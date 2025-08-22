@@ -20,5 +20,6 @@
         <mapping class="com.jspiders.data.entities.OrderItemsEntity"/>
         <mapping class="com.jspiders.data.entities.ProductEntity"/>
         <mapping class="com.jspiders.data.entities.CategoryEntity"/>
+
     </session-factory>
 </hibernate-configuration>
